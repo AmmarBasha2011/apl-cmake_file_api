@@ -1,0 +1,20 @@
+{
+  "name": "cmake_file_api",
+  "package": "cmake-file-api",
+  "version": "1.0.0",
+  "title": "مكتبة cmake_file_api للغة APL",
+  "description": "مكتبة cmake_file_api للغة APL. كلمات عربية للغة APL تلف حزمة cmake_file_api.",
+  "entry": "cmake_file_api_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cmake-file-api"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cmake_file_api"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cmake_file_api"
+}
